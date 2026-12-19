@@ -9,3 +9,7 @@
 .seasonal{justify-content:flex-start;width:max-content;max-width:100%;margin-top:10px}.winter .pair img+img{right:0%}html:lang(ja) .hero h1{letter-spacing:-.059em}.intro .swimmer{transform:scaleX(-1)}@media (max-width:810px){html:lang(ja) h1{font-size:clamp(2.16rem,9.4vw,3.65rem)}}
 .snowbay{width:100%;height:auto;border-radius:24px}.winter .watch{min-height:48px}.assets a{min-height:44px}dialog{width:min(43dvh,90vw)}dialog video{aspect-ratio:882/1916;object-fit:contain}summary,.navpress,.topshot{padding-block:10px}summary{white-space:nowrap}.logo{letter-spacing:-.035em}html:lang(zh-Hant){font-family:'Avenir Next','PingFang TC','Microsoft JhengHei',sans-serif}@media (max-width:510px){.intro nav{gap:10px}header{padding-block:12px}details a{min-height:44px}}
 .morecost{margin-top:.82em;font-size:.94rem}
+.webtry{display:inline-block;margin-top:15px;padding:8px 0;min-height:44px;color:#ffebbf;font-weight:700;line-height:1.46}.webtry:hover{color:#fff0dc}
+#welcome{display:flex;gap:9px;align-items:flex-start;max-width:43ch;font-size:.83rem;text-align:left;margin-top:24px;color:#116368;font-weight:600;line-height:1.52}
+#welcome svg{flex:none;color:#ab431f;margin-top:1px}
+@media(max-width:810px){#welcome{margin:16px auto 0;max-width:38ch;font-size:.78rem}.hero{gap:26px}}

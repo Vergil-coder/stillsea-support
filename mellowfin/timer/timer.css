@@ -1,0 +1,113 @@
+@font-face{font-family:SeaRound;src:url(SeaRound.woff) format('woff');font-display:swap;font-weight:400 800}
+:root{color-scheme:light;--ink:#0b3745;--tide:#065f68;--paper:#f9faf2;--accent:#a33c21;--gutter:clamp(26px,6.2vw,136px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,p{margin:0}
+body{position:relative;display:grid;grid-template-rows:auto 1fr auto;min-height:100vh;min-height:100svh;color:var(--ink);background:var(--paper);font:500 17px/1.55 'Avenir Next','Trebuchet MS','PingFang SC','Hiragino Sans',sans-serif;overflow-x:hidden}
+html:lang(zh-Hant) body{font-family:'Avenir Next','PingFang TC','Microsoft JhengHei',sans-serif}
+a,button{font:inherit;color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+button{cursor:pointer;background:none;border:none;padding:0}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #b4452a;outline-offset:5px}
+a:hover,button:hover,summary:hover{color:var(--accent)}
+.skip{position:fixed;z-index:12;left:4px;top:-150px;padding:15px;background:var(--paper)}
+.skip:focus{top:4px}
+header,footer,header nav,.brand,.store,footer div,#share,.primary,#app,.controls,#sound,#toggle,#qr{display:flex;align-items:center}
+header,footer{position:relative;padding-inline:var(--gutter);justify-content:space-between;gap:18px}
+header{padding-block:clamp(21px,4vh,52px);z-index:6}
+footer{padding-block:20px 24px;z-index:3}
+header nav{gap:clamp(16px,2.1vw,36px);font-size:15px}
+.brand,.store,.primary,#app,details a,footer a{text-decoration:none}
+.brand{gap:12px;line-height:1.2;letter-spacing:-.052em;font:italic 700 31px Georgia,'Iowan Old Style',serif}
+.brand img{border-radius:25%;box-shadow:0 5px 13px #0a3e4f22}
+html:is(:lang(zh),:lang(ja)) .brand{font:600 28px SeaRound,'PingFang SC',sans-serif;letter-spacing:.035em}
+.store{gap:4px;font-weight:700;border:1px solid #06374759;border-radius:36px;padding:10px 18px;background:#fffcf1c9;white-space:nowrap}
+.store:hover{background:#fffaf0;border-color:var(--accent)}
+details{position:relative}
+summary{cursor:pointer;white-space:nowrap;font-weight:700;padding-block:12px}
+details>div{display:grid;position:absolute;right:0;top:100%;background:#fffef8;padding:10px;min-width:160px;border-radius:19px;box-shadow:0 12px 42px #03282e2e}
+details a{padding:10px 12px;min-height:44px;border-radius:12px}
+details a:hover,[aria-current]{background:#d9f5ef}
+main{display:grid;align-content:center;grid-template-columns:49% 51%;grid-template-rows:auto auto;row-gap:clamp(20px,3.4vh,32px);padding:16px var(--gutter) 42px;width:100%}
+.prose,.actions{max-width:590px;width:91%;position:relative;z-index:2}
+#phase{text-transform:uppercase;letter-spacing:.15em;font-size:13px;font-weight:750;color:var(--tide);margin-bottom:21px}
+h1{line-height:1.03;letter-spacing:-.052em;font:500 clamp(54px,6.35vw,106px)/1.03 Georgia,'Iowan Old Style',serif;overflow-wrap:break-word;text-wrap:balance}
+h1 span,h1 em{display:block}
+h1 em{color:var(--tide)}
+html:is(:lang(zh),:lang(ja)) h1{font:600 clamp(54px,5.4vw,102px)/1.12 SeaRound,'PingFang SC',sans-serif;letter-spacing:-.016em}
+html:is(:lang(zh),:lang(ja)) h1 em{font-style:normal}
+#description{max-width:41ch;font-size:clamp(17px,1.35vw,23px);color:#204e5b;margin-top:25px;text-wrap:pretty}
+#description:empty{display:none}
+body:not([data-phase=idle]) h1{font-size:clamp(46px,4.9vw,80px);line-height:1.08}
+#clock{font:400 clamp(98px,11.5vw,181px)/1.04 'Avenir Next','Helvetica Neue',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.067em;color:#093a4b;margin-left:-.037em}
+.controls{gap:12px 21px;flex-wrap:wrap}
+.primary,#app{min-height:57px;display:inline-flex;justify-content:center;letter-spacing:-.01em;border-radius:42px;background:#073b4b;color:#fffef5;font-size:17px;font-weight:700;padding:13px clamp(18px,2.1vw,36px);gap:.5em;line-height:1.25;box-shadow:0 8px 19px #03515f21}
+.primary:hover,#app:hover{color:#fffff8;background:var(--tide)}
+#secondary,#restart{min-height:46px;font-size:16px;font-weight:650;text-decoration:underline;text-decoration-color:#679998;text-underline-offset:5px}
+#secondary{color:var(--tide)}
+#secondary:hover,#restart:hover{text-decoration-color:currentColor;color:var(--accent)}
+.small{font-size:14px;color:#476675}
+#notice{margin-top:16px;max-width:46ch;line-height:1.5}
+#sound{flex-wrap:wrap;gap:3px 13px;margin-top:10px}
+#toggle{gap:10px;padding-block:10px;min-height:44px;font-size:15px;font-weight:650}
+#toggle span{font-size:13px;min-width:43px;padding:2px 11px;border-radius:26px;background:#dee9e7}
+#toggle[aria-pressed=true] span{color:#fffdf7;background:var(--tide)}
+#qr{gap:13px;font-weight:650;font-size:16px;margin:12px 0 0 -6px}
+#qr small{font-size:13px;font-weight:500}
+.water{grid-column:2;grid-row:1/3;display:grid;place-items:center;min-height:clamp(420px,60vh,730px)}
+.water:before{content:"";position:absolute;inset:0 0 0 45%;background:linear-gradient(180deg,#f9faf273 0%,transparent 22%,transparent 77%,#fff5e19c),url('../media/cove.jpg') 48% 45%/cover no-repeat;border-radius:46% 0 0 46%/100% 0 0 100%;z-index:0}
+.orb{position:relative;width:min(31vw,52vh,580px);aspect-ratio:1;isolation:isolate;display:grid;place-items:center;transform:translateX(5%)}
+.circle{position:absolute;inset:4%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px #ecfcf9d9,0 0 0 clamp(7px,1vw,17px) #dcf9f74a,0 35px 115px #00365936}
+.circle img,video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.circle:after,.bubble:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 7px 10px 18px #fffc, inset -5px -10px 22px #09607a35;border-radius:inherit}
+.progress{position:absolute;display:block;inset:0;width:100%;height:100%;fill:none;stroke:#f8fffea1;stroke-width:.75;pointer-events:none;overflow:visible}
+#progress{stroke:#0d6174;stroke-width:2.35;stroke-linecap:round}
+#tap{display:block;position:absolute;inset:4%;border-radius:50%;touch-action:manipulation}
+#tap:focus-visible{outline-offset:0}
+#tap:hover{box-shadow:0 0 0 4px #fffdf5cc}
+.fish{width:36%;height:auto;position:absolute;left:-8%;bottom:-9%;pointer-events:none;filter:drop-shadow(0 12px 10px #00506747)}
+body:not([data-phase=idle]) .fish{visibility:hidden}
+.bubble{pointer-events:none;position:absolute;border-radius:50%;border:2px solid #ffffffba;box-shadow:inset 4px 6px 9px #ffffff5c}
+.bubble:after{inset:12% 42% 65% 10%;background:#fffaf1d8;box-shadow:none;transform:rotate(-30deg)}
+.one{width:7%;aspect-ratio:1;top:14%;right:2%}.two{width:3.8%;aspect-ratio:1;top:7%;right:0}.three{width:4.6%;aspect-ratio:1;top:74%;right:-5%}
+footer,footer a,footer button{font-size:14px;font-weight:600}
+footer div{flex-wrap:wrap;gap:4px 24px}
+footer a,#share{line-height:1.2;min-height:44px;display:inline-flex;align-items:center;gap:7px}
+footer .small{font-weight:700;color:#113f50}
+#link{background:#fffefa;border:1px solid #286a73;width:19em;max-width:90vw;padding:8px;border-radius:8px;font:inherit}
+@media(min-aspect-ratio:3/2) and (min-width:1150px){
+.water:before{background-image:linear-gradient(180deg,#f9faf273 0%,transparent 22%,transparent 77%,#fff5e1a1),url('reef-wide.jpg');background-position:center}
+}
+@media(min-width:1900px){:root{--gutter:9vw}.prose,.actions{max-width:740px}}
+@media(max-height:710px) and (min-width:851px){
+header,footer{padding-block:12px}main{padding-block:16px}.water{min-height:47vh}#phase{margin-bottom:12px}#description{margin-top:16px}h1{font-size:clamp(52px,6.4vw,88px)}#qr{display:none}
+}
+@media(min-width:851px) and (max-width:1100px){
+:root{--gutter:5vw}.primary,#app,#secondary,#restart{font-size:15px}.controls{gap:6px 13px}.prose,.actions{width:95%}
+}
+@media(max-width:850px){
+:root{--gutter:max(19px,5vw)}
+body{background:#fbfaf2;position:relative;grid-template-rows:auto min-content 1fr}
+header{padding-block:14px}header nav{gap:clamp(11px,3vw,19px);font-size:14px}
+.brand{font-size:25px;gap:8px}.brand img{width:35px;height:auto}.store{font-size:14px;padding:10px 14px}
+html:is(:lang(zh),:lang(ja)) .brand{font-size:21px}
+main{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;gap:0;padding-top:clamp(9px,2.2vh,24px);padding-bottom:7px}
+.prose,.actions{width:100%;max-width:540px}
+h1,html:is(:lang(zh),:lang(ja)) h1{font-size:clamp(42px,8.9vw,61px);line-height:1.08}
+body:not([data-phase=idle]) h1{font-size:clamp(37px,7.4vw,53px)}
+#phase{margin-bottom:10px;font-size:11px}
+#description{margin:12px auto 0;max-width:40ch;font-size:16px;line-height:1.47}
+#clock{font-size:clamp(74px,17vw,124px)}
+.water{width:100%;position:relative;min-height:0;margin:20px auto 26px;isolation:isolate}
+.water:before{inset:-23% calc(-1 * var(--gutter));z-index:-1;border-radius:0;background:linear-gradient(180deg,#fbfaf2 0%,#fbfaf2e0 11%,transparent 37%,transparent 65%,#fbfaf2df 89%,#fbfaf2 100%),url('reef-wide.jpg') center 58%/cover no-repeat;pointer-events:none}
+.orb{transform:none;width:clamp(180px,min(33svh,63vw),326px)}
+.fish{left:-16%;bottom:-7%;width:42%}.one{right:-6%}.two{right:-8%;top:6%}
+.controls,#sound{justify-content:center}.controls{gap:3px 15px}#notice,#soundNotice{margin:10px auto 0;font-size:13px;max-width:36ch}
+.primary,#app,#secondary{font-size:16px}#qr{display:none}
+#restart{font-size:14px}footer{padding-block:8px;align-self:end;gap:2px 20px;justify-content:center;flex-wrap:wrap}footer .small{font-size:12px;font-weight:500;color:#476675}footer div{justify-content:center}footer a,#share{font-size:13px}
+}
+@media(max-width:550px){header{gap:10px}.controls{flex-direction:column}.controls .primary,#app{min-width:min(250px,100%)}.primary{min-height:53px}.store{border:0;background:none;padding-inline:0;gap:0}.store svg{width:14px}.brand{font-size:22px}.brand img{width:31px}#description{font-size:15px}.actions #notice{margin-top:3px}.water{margin-top:17px;margin-bottom:20px}#sound{margin-top:3px;flex-direction:column}#soundNotice{margin-top:0}.small{line-height:1.36}}
+@media(max-width:374px){.brand{font-size:20px}.brand img{width:26px}html:is(:lang(zh),:lang(ja)) .brand{font-size:18px}header nav{gap:9px;font-size:12px}.store{font-size:12px}header{padding-block:5px}.water{margin-block:16px}h1,html:is(:lang(zh),:lang(ja)) h1{font-size:38px}#description{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+body:is([data-phase=idle],[data-phase=result]) #progress{stroke:none}
+@media(max-width:850px){.water:before{mask-image:linear-gradient(180deg,transparent 0%,black 5%,black 93%,transparent 100%)}}
+@media(min-width:851px) and (max-width:1160px){.actions{width:89%}.controls{column-gap:14px}}
